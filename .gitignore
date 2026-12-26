@@ -1,0 +1,42 @@
+# Secrets & Environment Files (Security Checklist #6)
+.env
+.env.*
+backend/.env
+backend/.env.*
+!.env.example
+!backend/.env.example
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+secrets/
+
+# Database Schema & SQL dumps (jangan di-push ke GitHub)
+docs/DATABASE_SCHEMA.sql
+*.sql
+*.dump
+*.backup
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Golang Backend
+backend/bin/
+backend/tmp/
+backend/*.exe
+backend/coverage.out
+
+# Flutter Frontend
+frontend/.dart_tool/
+frontend/.flutter-plugins
+frontend/.flutter-plugins-dependencies
+frontend/.packages
+frontend/build/
+frontend/.pub-cache/
+frontend/ios/Pods/
+frontend/android/.gradle/

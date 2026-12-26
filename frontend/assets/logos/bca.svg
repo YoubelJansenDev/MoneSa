@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#0060AF"/>
+  <path d="M14 23C19 18 27 18 32 23C37 28 45 28 50 23" stroke="#7DD3FC" stroke-width="2.6" stroke-linecap="round" opacity="0.85"/>
+  <text x="32" y="42" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="18" font-weight="800" letter-spacing="0.8">BCA</text>
+</svg>
